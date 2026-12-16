@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#2b2620"/>
+  <circle cx="34" cy="34" r="4" fill="#1d1915"/><circle cx="70" cy="34" r="4" fill="#1d1915"/>
+  <circle cx="206" cy="34" r="4" fill="#1d1915"/><circle cx="206" cy="206" r="4" fill="#1d1915"/>
+  <circle cx="34" cy="206" r="4" fill="#1d1915"/>
+  <!-- chave-molde de latão -->
+  <circle cx="66" cy="104" r="34" fill="none" stroke="#c9a227" stroke-width="16"/>
+  <rect x="92" y="96" width="118" height="17" rx="8" fill="#c9a227"/>
+  <rect x="92" y="96" width="118" height="6" rx="3" fill="#e8cf7a"/>
+  <rect x="168" y="108" width="15" height="38" fill="#c9a227"/>
+  <rect x="192" y="108" width="15" height="28" fill="#c9a227"/>
+  <!-- etiqueta de papel -->
+  <g transform="rotate(-6 120 182)">
+    <rect x="58" y="162" width="124" height="40" rx="6" fill="#efe3c2"/>
+    <circle cx="74" cy="182" r="7" fill="none" stroke="#8c6a1d" stroke-width="3"/>
+    <text x="90" y="190" font-family="Georgia,serif" font-size="21" fill="#4a3a14">792 · SDK</text>
+  </g>
+</svg>
