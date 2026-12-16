@@ -1,0 +1,118 @@
+{
+  "baseUrl": "https://api.livraria.exemplo/v1",
+  "nome": "Livraria",
+  "operacoes": [
+    {
+      "caminho": "/livros",
+      "descricao": "Lista livros do catálogo, com busca e limite.",
+      "metodo": "GET",
+      "nome": "listarLivros",
+      "parametros": [
+        {
+          "local": "query",
+          "nome": "busca",
+          "obrigatorio": false,
+          "tipo": "texto"
+        },
+        {
+          "local": "query",
+          "nome": "limite",
+          "obrigatorio": false,
+          "tipo": "inteiro"
+        },
+        {
+          "local": "query",
+          "nome": "filial",
+          "obrigatorio": true,
+          "tipo": "texto"
+        }
+      ],
+      "resposta": "Livro[]"
+    },
+    {
+      "caminho": "/livros/{id}",
+      "descricao": "Busca um livro pelo id.",
+      "metodo": "GET",
+      "nome": "obterLivro",
+      "parametros": [
+        {
+          "local": "path",
+          "nome": "id",
+          "obrigatorio": true,
+          "tipo": "inteiro"
+        }
+      ],
+      "resposta": "Livro"
+    },
+    {
+      "caminho": "/livros",
+      "descricao": "Cadastra um livro novo.",
+      "metodo": "POST",
+      "nome": "criarLivro",
+      "parametros": [
+        {
+          "local": "body",
+          "nome": "titulo",
+          "obrigatorio": true,
+          "tipo": "texto"
+        },
+        {
+          "local": "body",
+          "nome": "autor",
+          "obrigatorio": true,
+          "tipo": "texto"
+        },
+        {
+          "local": "body",
+          "nome": "preco",
+          "obrigatorio": false,
+          "tipo": "numero"
+        },
+        {
+          "local": "body",
+          "nome": "isbn",
+          "obrigatorio": false,
+          "tipo": "texto"
+        }
+      ],
+      "resposta": "Livro"
+    },
+    {
+      "caminho": "/livros/{id}",
+      "descricao": "Remove um livro do catálogo.",
+      "metodo": "DELETE",
+      "nome": "removerLivro",
+      "parametros": [
+        {
+          "local": "path",
+          "nome": "id",
+          "obrigatorio": true,
+          "tipo": "inteiro"
+        }
+      ],
+      "resposta": "void"
+    },
+    {
+      "caminho": "/livros/{id}/emprestimo",
+      "descricao": "Registra o empréstimo de um livro.",
+      "metodo": "POST",
+      "nome": "emprestarLivro",
+      "parametros": [
+        {
+          "local": "path",
+          "nome": "id",
+          "obrigatorio": true,
+          "tipo": "inteiro"
+        },
+        {
+          "local": "body",
+          "nome": "leitor",
+          "obrigatorio": true,
+          "tipo": "texto"
+        }
+      ],
+      "resposta": "Emprestimo"
+    }
+  ],
+  "versao": "2.0.0"
+}
